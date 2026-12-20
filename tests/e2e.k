@@ -21,5 +21,12 @@ fn main() {
     // 03: minimal valid IPv4 MTU=68 replay
     let s4 = net_link::link_status("wg0", true, true, 68, 100);
     assert(s4.ok && s4.mtu == 68 && s4.routable);
+    // diagnostic coverage
+    assert(net_link::link_diagnostic(0) == "ok");
+    assert(net_link::link_diagnostic(1) == "invalid_interface_name");
+    assert(net_link::link_diagnostic(2) == "invalid_mtu_range");
+    assert(net_link::link_diagnostic(3) == "invalid_link_speed");
+    assert(net_link::link_diagnostic(99) == "unknown_link_error");
+    assert(net_link::link_diagnostic(-1) == "unknown_link_error");
     print("E2E OK");
 }
