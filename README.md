@@ -1,6 +1,6 @@
 # k-net-link
 
-K0420 · 本地链路状态 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0420 · 本地链路状态 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 本地网络接口链路状态机与运行态（RFC 2863 UP/DOWN/LOWERLAYERDOWN）计算，校验接口名、MTU 68..65535 及速率。
 
@@ -11,7 +11,7 @@ K0420 · 本地链路状态 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import net_link;`：
 
 ```sh
-k add kense-labs/k-net-link --version "^0.1.0"
+k add kense-labs/k-net-link --version "^0.1.1"
 k lock
 k audit
 ```
