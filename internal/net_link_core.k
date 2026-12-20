@@ -1,4 +1,4 @@
-namespace core;
+namespace net_link_core;
 import std;
 
 fn valid_ifname(name: const u8[:]) -> bool {
