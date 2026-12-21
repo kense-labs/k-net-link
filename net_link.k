@@ -12,7 +12,7 @@ struct LinkState {
     speed_mbps: i64  = 0,
 }
 
-fn link_diagnostic(rc: i64) -> const u8[:] {
+inline fn link_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_interface_name"; }
     if rc == 2 { return "invalid_mtu_range"; }
@@ -20,7 +20,7 @@ fn link_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_link_error";
 }
 
-fn link_status(
+inline fn link_status(
     if_name:    const u8[:],
     admin_up:   bool,
     carrier:    bool,
